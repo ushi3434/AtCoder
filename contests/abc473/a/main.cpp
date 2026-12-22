@@ -5,7 +5,7 @@ int main()
     int n;
     std::cin >> n;
 
-    for(int i = 0; i < n / 2; i++)
+    for (int i = 0; i < n / 2; i++)
     {
         int in;
         std::cin >> in;
@@ -13,7 +13,7 @@ int main()
 
     int ans = 0;
 
-    for(int i = 0; i < n / 2; i++)
+    for (int i = 0; i < n / 2; i++)
     {
         int in;
         std::cin >> in;
